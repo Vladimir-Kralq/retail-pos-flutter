@@ -43,6 +43,22 @@ This was a team project. These are the parts I built.
 
 I wrote unit and widget tests for the filters, the variant selection rules, the dialogs at different screen sizes, and the device status panel.
 
+## Code in this repository
+
+This is an excerpt, not a complete app. It contains only the 15 files that I wrote entirely myself, so it does not build or run on its own.
+
+| Part | Files |
+|---|---|
+| Variant selection rules | [`variant_choice.dart`](lib/features/product_catalog/model/variant_choice.dart) |
+| Reading variant attributes from the ERP | [`variant_attributes.dart`](lib/entities/product/api/variant_attributes.dart) |
+| Fiscal device connection state | [`fiscal_link_monitor.dart`](lib/entities/fiscal_device/model/fiscal_link_monitor.dart) |
+| Device status panel | [`device_status/`](lib/widgets/device_status) |
+| Unit and widget tests | [`test/`](test) |
+
+The comments are in Bulgarian, as in the original project. I changed only the package name, the sample network addresses in the tests and one comment.
+
+The product filters and the variant dialog itself are described above, but their code is not included, because teammates also worked on those files.
+
 ## Note
 
-The project belongs to the company and works with an internal ERP, so the code is not published and the app cannot run outside the company network. This page contains no customer data, access keys or internal addresses.
+The project belongs to the company and works with an internal ERP. The rest of the code is not published. This repository contains no customer data, access keys or internal addresses.
