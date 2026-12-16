@@ -55,7 +55,7 @@ This is an excerpt, not a complete app. It contains only the 15 files that I wro
 | Device status panel | [`device_status/`](lib/widgets/device_status) |
 | Unit and widget tests | [`test/`](test) |
 
-The comments are in Bulgarian, as in the original project. I changed only the package name, the sample network addresses in the tests and one comment.
+The comments are in Bulgarian, as in the original project. I changed only the package name, the sample network addresses in the tests and two comments.
 
 The product filters and the variant dialog itself are described above, but their code is not included, because teammates also worked on those files.
 
